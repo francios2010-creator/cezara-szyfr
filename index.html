@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Szyfr Cezara — historia, zasada działania i interaktywny konwerter szyfrowania oraz odszyfrowywania wiadomości.">
+  <title>Szyfr Cezara — przewodnik po klasycznym szyfrze</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@500;600&family=Marcellus&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+
+  <header class="header" id="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Szyfr Cezara — strona główna">
+        <span class="brand-seal" aria-hidden="true">C</span>
+        <span><strong>ARCHIWUM C</strong><small>SZYFR CEZARA</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Główna nawigacja">
+        <a href="#historia">Historia</a>
+        <a href="#zasada">Zasada</a>
+        <a href="#ciekawostki">Ciekawostki</a>
+        <a class="nav-cta" href="#konwerter">Przetestuj szyfr</a>
+      </nav>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Otwórz menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <p class="kicker">KLASYK KRYPTOGRAFII · I WIEK P.N.E.</p>
+          <h1 id="hero-title">Sekret w <em>ruchu</em><br>alfabetu</h1>
+          <p>Poznaj jeden z najstarszych i najprostszych szyfrów przesunięcia — od starożytnego Rzymu aż po Twoją własną wiadomość.</p>
+          <a class="button button-primary" href="#konwerter">Zaszyfruj wiadomość <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="cipher-wheel reveal" aria-label="Schemat szyfru Cezara z przesunięciem o trzy pozycje">
+          <div class="wheel outer" aria-hidden="true"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span><span>H</span><span>I</span><span>J</span><span>K</span><span>L</span><span>M</span><span>N</span><span>O</span><span>P</span><span>Q</span><span>R</span><span>S</span><span>T</span><span>U</span><span>W</span><span>X</span><span>Y</span><span>Z</span></div>
+          <div class="wheel inner" aria-hidden="true"><span>D</span><span>E</span><span>F</span><span>G</span><span>H</span><span>I</span><span>J</span><span>K</span><span>L</span><span>M</span><span>N</span><span>O</span><span>P</span><span>Q</span><span>R</span><span>S</span><span>T</span><span>U</span><span>W</span><span>X</span><span>Y</span><span>Z</span><span>A</span><span>B</span><span>C</span></div>
+          <div class="wheel-center"><strong>+3</strong><span>PRZESUNIĘCIE</span></div>
+        </div>
+      </div>
+      <div class="hero-index" aria-hidden="true"><span>01</span><i></i><span>04</span></div>
+    </section>
+
+    <section class="section history" id="historia" aria-labelledby="history-title">
+      <div class="container history-grid">
+        <div class="history-visual reveal">
+          <div class="roman-card">
+            <span class="roman-number">I</span>
+            <div class="laurel" aria-hidden="true">❧</div>
+            <p>GAIVS IVLIVS<br>CAESAR</p>
+            <strong>100–44 p.n.e.</strong>
+          </div>
+        </div>
+        <div class="history-copy reveal">
+          <p class="kicker">POCHODZENIE</p>
+          <h2 id="history-title">Z Rzymu do <em>nowoczesności</em></h2>
+          <p class="lead">Szyfr Cezara został nazwany na cześć Juliusza Cezara, który używał go do przekazywania poufnych wiadomości wojskowych.</p>
+          <p>Jest to szyfr podstawieniowy, w którym każda litera tekstu jawnego zostaje zastąpiona inną literą przesuniętą o stałą liczbę pozycji w alfabecie. Według historycznych źródeł Cezar używał najczęściej przesunięcia o trzy miejsca.</p>
+          <blockquote>„Jeśli informacja ma dotrzeć do jednego adresata, musi pozostać tajemnicą po drodze.”</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section principle" id="zasada" aria-labelledby="principle-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="kicker">JAK DZIAŁA</p>
+          <h2 id="principle-title">Jedna zasada.<br><em>Prosty mechanizm.</em></h2>
+        </div>
+        <div class="principle-grid">
+          <article class="step-card reveal">
+            <span class="step-no">01</span>
+            <div class="step-icon" aria-hidden="true">A</div>
+            <h3>Wybierz literę</h3>
+            <p>Każda litera tekstu jawnego ma swoją pozycję w alfabecie.</p>
+          </article>
+          <div class="step-arrow" aria-hidden="true">→</div>
+          <article class="step-card reveal">
+            <span class="step-no">02</span>
+            <div class="step-icon shift" aria-hidden="true">A<span>+3</span></div>
+            <h3>Przesuń ją</h3>
+            <p>Przesuń literę o ustaloną liczbę pozycji, np. o trzy miejsca.</p>
+          </article>
+          <div class="step-arrow" aria-hidden="true">→</div>
+          <article class="step-card reveal">
+            <span class="step-no">03</span>
+            <div class="step-icon" aria-hidden="true">D</div>
+            <h3>Zapisz wynik</h3>
+            <p>Litera zastępcza tworzy szyfrogram. Powtórz dla całego tekstu.</p>
+          </article>
+        </div>
+        <div class="example reveal">
+          <div class="example-row">
+            <span>Tekst jawny</span>
+            <strong class="plain-example">KOD CEZARA</strong>
+            <small>A → D przy przesunięciu +3</small>
+          </div>
+          <div class="example-arrow" aria-hidden="true">↓</div>
+          <div class="example-row result">
+            <span>Szyfrogram</span>
+            <strong>NRG FHCZDU</strong>
+            <small>Polski tekst bez polskich znaków</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section converter" id="konwerter" aria-labelledby="converter-title">
+      <div class="container">
+        <div class="converter-heading reveal">
+          <div>
+            <p class="kicker">LABORATORIUM SZYFRÓW</p>
+            <h2 id="converter-title">Przetestuj <em>szyfr</em></h2>
+          </div>
+          <div class="shift-control">
+            <label for="shift">Klucz przesunięcia</label>
+            <div class="stepper">
+              <button type="button" id="shift-down" aria-label="Zmniejsz przesunięcie">−</button>
+              <input id="shift" type="number" value="3" min="-25" max="25" aria-label="Wartość przesunięcia">
+              <button type="button" id="shift-up" aria-label="Zwiększ przesunięcie">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="converter-grid reveal">
+          <div class="text-panel">
+            <label for="input-text">Wiadomość wejściowa</label>
+            <textarea id="input-text" rows="8" placeholder="Wpisz tekst po polsku lub angielsku...">Spotkajmy się o ósmej.</textarea>
+            <div class="panel-meta"><span id="character-count">23 znaki</span><button id="clear-text" type="button">Wyczyść</button></div>
+          </div>
+          <div class="operation-panel" aria-label="Operacja szyfrowania">
+            <button class="operation-btn" id="encrypt-btn" type="button"><span aria-hidden="true">E</span><strong>Zaszyfruj</strong><small>tekst → szyfrogram</small></button>
+            <button class="operation-btn" id="decrypt-btn" type="button"><span aria-hidden="true">D</span><strong>Odszyfruj</strong><small>szyfrogram → tekst</small></button>
+          </div>
+          <div class="text-panel output-panel">
+            <div class="output-label"><label for="output-text">Wynik</label><button id="copy-result" type="button" aria-label="Skopiuj wynik">Kopiuj</button></div>
+            <textarea id="output-text" rows="8" readonly placeholder="Tutaj pojawi się wynik..."></textarea>
+            <div class="panel-meta"><span id="output-status">Gotowy do szyfrowania</span></div>
+          </div>
+        </div>
+        <div class="alphabet-track reveal" aria-label="Mapa przesunięcia alfabetu">
+          <div><span>Tekst jawny</span><div id="alphabet-original" class="alphabet-letters"></div></div>
+          <div><span>Szyfrogram</span><div id="alphabet-shifted" class="alphabet-letters shifted"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section facts" id="ciekawostki" aria-labelledby="facts-title">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="kicker">ZA KULISAMI</p>
+          <h2 id="facts-title">Małe tajemnice <em>historii</em></h2>
+        </div>
+        <div class="facts-grid">
+          <article class="fact-card reveal">
+            <span>01</span>
+            <h3>Mała przestrzeń kluczy</h3>
+            <p>W polskim alfabecie można testować tylko 32 przesunięcia. To sprawia, że szyfr łatwo złamać przez brute force.</p>
+          </article>
+          <article class="fact-card reveal">
+            <span>02</span>
+            <h3>Analiza częstości</h3>
+            <p>Kryptolog może porównać występowanie liter w szyfrogramie z częstotliwością liter w języku polskim.</p>
+          </article>
+          <article class="fact-card reveal">
+            <span>03</span>
+            <h3>Nie tylko literki</h3>
+            <p>Warto zachować spacje i znaki interpunkcyjne — to nie są części szyfrowanej treści, lecz elementy czytelności.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <a class="brand footer-brand" href="#top"><span class="brand-seal" aria-hidden="true">C</span><span><strong>ARCHIWUM C</strong><small>SZYFR CEZARA</small></span></a>
+      <p>Przewodnik po jednym z najstarszych szyfrów przesunięcia.</p>
+      <a class="back-link" href="#top">Powrót na górę <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <div class="copy-toast" id="copy-toast" role="status" aria-live="polite">Skopiowano do schowka</div>
+  <script src="js/script.js"></script>
+</body>
+</html>
